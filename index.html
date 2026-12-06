@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,user-scalable=no">
+<title>Pen Fight 3D</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Bungee&family=Rajdhani:wght@500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css"><link rel="stylesheet" href="css/extra.css">
+<script type="importmap">{"imports":{"three":"./libs/three/build/three.module.js","three/addons/":"./libs/three/examples/jsm/"}}</script>
+</head>
+<body>
+<div id="hud">
+  <div class="sc you"><small>YOU</small><b id="s0">0</b></div>
+  <div id="turn">YOUR FLICK</div>
+  <div class="sc foe"><small>RIVAL</small><b id="s1">0</b></div>
+</div>
+<div id="msg"></div>
+<div id="power"><i></i></div>
+<div id="menu" class="ui"><div class="panel">
+  <h1>PEN<br>FIGHT</h1>
+  <p class="tag">School-bench pen fighting. Land your pen across theirs.</p>
+  <div id="pens"></div><div id="stats"></div>
+  <p class="note">Pen stats are game values, not real-world measurements.</p>
+  <div class="diff"><button data-d="0">Easy</button><button data-d="1" class="on">Medium</button><button data-d="2">Hard</button></div>
+  <div class="mode"><button id="start">VS COMPUTER</button><button id="mk">CREATE ROOM</button><input id="code" maxlength="5" placeholder="CODE"><button id="join">JOIN</button></div>
+  <button id="again">REMATCH</button>
+  <p id="status"></p>
+</div></div>
+<script src="libs/peerjs.min.js"></script>
+<script type="module" src="js/main.js"></script>
+</body>
+</html>
